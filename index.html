@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Nama Kamu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #222;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00adb5;
+        }
+
+        section {
+            padding: 50px 10%;
+        }
+
+        .about {
+            background: #fff;
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .project-card a {
+            text-decoration: none;
+            color: #00adb5;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 768px){
+            section {
+                padding: 30px 5%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Nama Kamu</h1>
+    <p>Web Developer | UI Designer | Freelancer</p>
+    <nav>
+        <a href="#about">Tentang</a>
+        <a href="#projects">Proyek</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+</header>
+
+<section id="about">
+    <div class="about">
+        <h2>Tentang Saya</h2>
+        <p>
+            Halo! Saya seorang web developer yang fokus pada pembuatan website modern dan responsif.
+            Saya berpengalaman menggunakan HTML, CSS, dan JavaScript untuk membangun tampilan website yang menarik.
+        </p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Proyek Saya</h2>
+    <div class="projects">
+        <div class="project-card">
+            <h3>Website Toko Online</h3>
+            <p>Website e-commerce sederhana menggunakan HTML & CSS.</p>
+            <a href="#">Lihat Proyek</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Landing Page Produk</h3>
+            <p>Landing page modern dan responsif untuk promosi produk.</p>
+            <a href="#">Lihat Proyek</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Aplikasi To-Do List</h3>
+            <p>Aplikasi manajemen tugas sederhana berbasis web.</p>
+            <a href="#">Lihat Proyek</a>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="about">
+        <h2>Kontak</h2>
+        <p>Email: emailkamu@email.com</p>
+        <p>GitHub: github.com/usernamekamu</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Nama Kamu. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
